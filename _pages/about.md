@@ -37,6 +37,9 @@ Other
 News
 ======
 
+-  2026 Dec. 16: Congratulations! Our paper entitled "Signal Processing Techniques for Event-related Potentials: from Single-way to Multi-way Component Analysis" was accepted by Brain-Apparatus Communication: A Journal of Bacomics. 
+
+  
 -  2026 May. 8: Congratulations! Our paper entitled "Evaluating the effects of regularization and cross-validation parameters on the performance of SVM-based decoding of EEG data" was accepted by Cortex.  [doi:10.1016/j.cortex.2026.05.005](https://doi.org/10.1016/j.cortex.2026.05.005) 
 
   
